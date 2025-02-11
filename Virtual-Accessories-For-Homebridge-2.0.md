@@ -1,0 +1,10 @@
+# Virtual Accessories For Homebridge 2.0 will be a breaking update
+
+I initially wrote Virtual Accessories For Homebridge to
+* better manage my virtual accessories
+* reduce the number of plugins used
+* replace unmaintained or abandoned plugins with a Homebridge 2.0 ready plugin.
+
+This plugin started out with 4 virtual accessories, which I had a need for. Seeing I had gone through the trouble of writing it, I figured that I might as well share it. Maybe someone might find it useful. Apparently people have found it useful and they asked for additional accessories and now the number of supported virtual accessories stands at 10. And more features have been requested for existing accessories. I honestly didn't expect it to get this far, just maybe add 1 or 2 additional virtual accessories and maybe some additional switch types and sensor trigger types.
+
+However, as it has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be breaking changes. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add below the changes once I start work on v2.0.
