@@ -1,4 +1,4 @@
-# Virtual Accessories For Homebridge 2.0 will be a breaking update
+# Virtual Accessories For Homebridge v2.0.0 will be a breaking update
 
 I initially wrote Virtual Accessories For Homebridge to:
 1. better manage my virtual accessories
