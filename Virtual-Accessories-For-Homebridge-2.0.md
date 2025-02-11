@@ -9,4 +9,4 @@ This plugin started out with 4 virtual accessories, which I had a need for. Seei
 
 ### Why is this breaking update happening?
 
-However, as it has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be breaking changes. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add below the changes once I start work on v2.0.
+However, as it has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be breaking changes. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add below the changes once work on v2.0 gets underway.
