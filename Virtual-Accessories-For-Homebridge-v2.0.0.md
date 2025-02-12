@@ -10,3 +10,48 @@ This plugin started out with 4 virtual accessories, which I had a need for. Seei
 ### Why is this breaking update happening?
 
 However, as it has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be breaking changes. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add below the changes once work on v2.0 gets underway.
+
+> [!CAUTION]
+> Instead of a single breaking update, this transition will occur one accessory at a time. This will make it easier to go through the necessary changes without making one massive update, which would increase the risk for bugs. This means updating your configuration multiple times, but in smaller steps.
+
+### Updating Lock accessories
+
+This configuration change is required for Virtual Accessories for Homebridge vX.X.X (version yet unreleased)
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Lock",
+            "accessoryType": "lock",
+            "lockDefaultState": "unlocked",
+            "accessoryIsStateful": false,
+            "lockHardwareFinish": "tan"
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Lock",
+            "accessoryType": "lock",
+            "lockDefaultState": "unlocked",
+            "accessoryIsStateful": false,
+            "lockHardwareFinish": "tan"
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
