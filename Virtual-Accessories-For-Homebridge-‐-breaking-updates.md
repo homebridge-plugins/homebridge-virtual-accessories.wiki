@@ -1,4 +1,4 @@
-# Virtual Accessories For Homebridge v2.0.0 will be a breaking update
+# Virtual Accessories For Homebridge breaking updates
 
 I initially wrote Virtual Accessories For Homebridge to:
 1. better manage my virtual accessories
@@ -7,16 +7,18 @@ I initially wrote Virtual Accessories For Homebridge to:
 
 This plugin started out with 4 virtual accessories, which I had a need for. Seeing I had gone through the trouble of writing it, I figured that I might as well share it. Maybe someone might find it useful. Apparently people have found it useful and they asked for additional accessories and now the number of supported virtual accessories stands at 10. And more features have been requested for existing accessories. I honestly didn't expect it to get this far, just maybe add 1 or 2 additional virtual accessories and maybe some additional switch types and sensor trigger types.
 
-### Why is this breaking update happening?
+### Why are these breaking updates happening?
 
-However, as it has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be breaking changes. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add below the changes once work on v2.0 gets underway.
+However, as it has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be breaking changes. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add below the changes happen.
 
 > [!CAUTION]
 > Instead of a single breaking update, this transition will occur one accessory at a time. This will make it easier to go through the necessary changes without making one massive update, which would increase the risk for bugs. This means updating your configuration multiple times, but in smaller steps.
 
-### Updating Lock accessories
+## Version 1.7.0
 
-This configuration change is required for Virtual Accessories for Homebridge vX.X.X (version yet unreleased)
+These configuration changes are required for Virtual Accessories for Homebridge v1.7.0
+
+### Updating Lock accessories
 
 #### Old configuration
 
