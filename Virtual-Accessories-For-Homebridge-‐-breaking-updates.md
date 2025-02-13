@@ -19,7 +19,7 @@ The affected accessories are: Doorbell, Garage Door, Switch, Valve, and Window C
 > [!Caution]
 > Before updating, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
 > 
-> <img src="assets/keepaccessories.png" height="240" />
+> <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/keepaccessories.png" height="240" />
 
 
 ## Version 1.7.0
