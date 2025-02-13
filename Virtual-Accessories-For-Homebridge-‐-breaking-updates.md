@@ -14,6 +14,14 @@ However, as it has gotten bigger, it is starting to become a little bit unwieldy
 > [!NOTE]
 > Instead of a single breaking update, this transition will occur one accessory at a time. This will make it easier to go through the necessary changes without making one massive update, which would increase the risk for bugs. This means updating your configuration multiple times, but in smaller steps.
 
+The affected accessories are: Doorbell, Garage Door, Switch, Valve, and Window Covering.
+
+> [!Caution]
+> Before updating, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
+> 
+> <img src="assets/keepaccessories.png" height="240" />
+
+
 ## Version 1.7.0
 
 These configuration changes are required for Virtual Accessories for Homebridge v1.7.0
