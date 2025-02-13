@@ -49,9 +49,12 @@ These configuration changes are required for Virtual Accessories for Homebridge 
             "accessoryID": "1234567",
             "accessoryName": "My Lock",
             "accessoryType": "lock",
-            "lockDefaultState": "unlocked",
-            "accessoryIsStateful": false,
-            "lockHardwareFinish": "tan"
+            "lock": {
+                "defaultState": "locked",
+                "hardwareFinish": "silver",
+                "hasAudioFeedback": false,
+                "autoSecurityTimeout": 5
+            }
         }
     ],
     "platform": "VirtualAccessoriesForHomebridge"
