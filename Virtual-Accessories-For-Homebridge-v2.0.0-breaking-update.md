@@ -15,14 +15,6 @@ As Virtual Accessories For Homebridge has gotten bigger, it is starting to becom
 
 The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve, and Window Covering. The newer accessories are already using the new configuration style.
 
-[x] Doorbell<br/>
-[ ] Garage Door<br/>
-[x] Lock<br/>
-[ ] Sensor<br/>
-[ ] Switch<br/>
-[ ] Valve<br/>
-[ ] Window Covering<br/>
-
 > [!Caution]
 > Before updating, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
 > 
