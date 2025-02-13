@@ -14,6 +14,8 @@ However, as it has gotten bigger, it is starting to become a little bit unwieldy
 > [!NOTE]
 > Instead of a single breaking update, this transition will occur one accessory at a time. This will make it easier to go through the necessary changes without making one massive update, which would increase the risk for bugs. This means updating your configuration multiple times, but in smaller steps.
 
+### Which accessories will be affected?
+
 The affected accessories are: Doorbell, Garage Door, Switch, Valve, and Window Covering.
 
 > [!Caution]
