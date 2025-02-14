@@ -8,14 +8,14 @@ This plugin started out with 4 virtual accessories, which I had a need for. Seei
 
 ### Why is this breaking update happening?
 
-As Virtual Accessories For Homebridge has gotten bigger, it is starting to become a little bit unwieldy. So, to make it easier to support additional functionality, I need to make some changes to the configuration layout and this will be a breaking change. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add details below when the changes happen.
+As Virtual Accessories For Homebridge has started supporting more accessories, it is starting to become harder to add new functionality. So, to simplify the process, I need to make some changes to the configuration layout and this will be a breaking change. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add details below as the changes are introduced.
 
 ### Which accessories will be affected?
 
-The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve, and Window Covering. The newer accessories are already using the new configuration style.
+The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve, and Window Covering. The newer accessories are already using the new configuration format.
 
 > [!Caution]
-> Before updating, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
+> Before updating to Virtual Accessories For Homebridge v2.0.0, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
 > 
 > <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/keepaccessories.png" height="240" />
 
