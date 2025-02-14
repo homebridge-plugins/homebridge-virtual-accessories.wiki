@@ -9,7 +9,7 @@
 
   - [Why is this breaking update happening?](#why-is-this-breaking-update-happening)
   - [Which accessories will be affected?](#which-accessories-will-be-affected)
-  - [These configuration changes are required for Virtual Accessories for Homebridge v2.0.0](#these-configuration-changes-are-required-for-virtual-accessories-for-homebridge-v200)
+  - [Configuration changes required for Virtual Accessories for Homebridge v2.0.0](#configuration-changes-required-for-virtual-accessories-for-homebridge-v200)
     - [Updating Doorbell accessories](#updating-doorbell-accessories)
     - [Updating Garage Door accessories](#updating-garage-door-accessories)
     - [Updating Lock accessories](#updating-lock-accessories)
@@ -41,7 +41,7 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 > 
 > <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/keepaccessories.png" height="240" />
 
-## These configuration changes are required for Virtual Accessories for Homebridge v2.0.0
+## Configuration changes required for Virtual Accessories for Homebridge v2.0.0
 
 ### Updating Doorbell accessories
 
