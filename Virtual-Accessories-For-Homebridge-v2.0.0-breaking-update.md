@@ -78,7 +78,8 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
         }
     ],
     "platform": "VirtualAccessoriesForHomebridge"
-}```
+}
+```
 
 #### New configuration
 
@@ -97,7 +98,8 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
         }
     ],
     "platform": "VirtualAccessoriesForHomebridge"
-}```
+}
+```
 
 #
 
