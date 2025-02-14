@@ -1,3 +1,27 @@
+## <!-- Thin separator line -->
+
+<details>
+  <summary>
+    
+  ## Table Of Contents
+
+  </summary>
+
+  - [Why is this breaking update happening?](#why-is-this-breaking-update-happening)
+  - [Which accessories will be affected?](#which-accessories-will-be-affected)
+  - [These configuration changes are required for Virtual Accessories for Homebridge v2.0.0](#these-configuration-changes-are-required-for-virtual-accessories-for-homebridge-v200)
+    - [Updating Doorbell accessories](#updating-doorbell-accessories)
+    - [Updating Garage Door accessories](#updating-garage-door-accessories)
+    - [Updating Lock accessories](#updating-lock-accessories)
+    - [Updating Valve accessories](#updating-valve-accessories)
+    - [Updating Window Covering accessories](#updating-window-covering-accessories)
+    - [Updating Switch accessories](#updating-switch-accessories)
+    - [Updating Sensor accessories](#updating-sensor-accessories)
+</details>
+
+## <!-- Thin separator line -->
+
+### Why is this breaking update happening?
 
 I initially wrote Virtual Accessories For Homebridge to:
 1. better manage my virtual accessories
@@ -5,8 +29,6 @@ I initially wrote Virtual Accessories For Homebridge to:
 3. replace unmaintained or abandoned plugins with a supported and Homebridge 2.0 ready plugin
 
 This plugin started out with 4 virtual accessories, which I had a need for. Seeing I had gone through the trouble of writing it, I figured that I might as well share it. Maybe someone might find it useful. Apparently people have found it useful and they asked for additional accessories and now the number of supported virtual accessories stands at 10. And more features have been requested for existing accessories. I honestly didn't expect it to get this far, just maybe add 1 or 2 additional virtual accessories and maybe some additional switch types and sensor trigger types.
-
-### Why is this breaking update happening?
 
 As Virtual Accessories For Homebridge has started supporting more accessories, it is starting to become harder to add new functionality. So, to simplify the process, I need to make some changes to the configuration layout and this will be a breaking change. Anyone using this plugin will need to make manual edits or reconfigure all of their accessories from scratch. I will add details below as the changes are introduced.
 
