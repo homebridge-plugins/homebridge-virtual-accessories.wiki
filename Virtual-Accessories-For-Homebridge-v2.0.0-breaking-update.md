@@ -61,6 +61,46 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 
 #
 
+### Updating Garage Door accessories
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Garage Door",
+            "accessoryType": "garagedoor",
+            "garageDoorDefaultState": "closed",
+            "accessoryIsStateful": false
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Garage Door",
+            "accessoryType": "garagedoor",
+            "garageDoor": {
+                "defaultState": "closed"
+            }
+            "accessoryIsStateful": false
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}```
+
+#
+
 ### Updating Lock accessories
 
 #### Old configuration
