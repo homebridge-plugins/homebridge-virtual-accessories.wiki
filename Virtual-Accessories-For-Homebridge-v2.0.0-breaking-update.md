@@ -22,6 +22,46 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 
 ## These configuration changes are required for Virtual Accessories for Homebridge v2.0.0
 
+### Updating Doorbell accessories
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Doorbell",
+            "accessoryType": "doorbell",
+            "doorbellVolume": 100
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Doorbell",
+            "accessoryType": "doorbell",
+            "doorbell": {
+                "volume": 100
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#
+
 ### Updating Lock accessories
 
 #### Old configuration
