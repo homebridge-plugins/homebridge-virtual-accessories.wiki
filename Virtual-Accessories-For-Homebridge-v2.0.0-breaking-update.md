@@ -201,8 +201,8 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
             "accessoryName": "My Valve",
             "accessoryType": "valve",
             "valve": {
-                "type": "showerhead",
-                "duration": 15
+                "type": "waterfaucet",
+                "duration": 0
             }
         }
     ],
