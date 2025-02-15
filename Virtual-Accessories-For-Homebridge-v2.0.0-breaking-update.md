@@ -1,5 +1,3 @@
-## <!-- Thin separator line -->
-
 <details>
   <summary>
     
