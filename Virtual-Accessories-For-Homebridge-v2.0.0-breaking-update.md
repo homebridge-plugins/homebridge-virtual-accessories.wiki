@@ -167,3 +167,89 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
     "platform": "VirtualAccessoriesForHomebridge"
 }
 ```
+
+#
+
+### Updating Valve accessories
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Valve",
+            "accessoryType": "valve",
+            "valveType": "waterfaucet",
+            "valveDuration": 0
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Valve",
+            "accessoryType": "valve",
+            "valve": {
+                "type": "showerhead",
+                "duration": 15
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#
+
+### Updating Window Covering accessories
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Blinds",
+            "accessoryType": "windowcovering",
+            "windowCoveringDefaultState": "closed",
+            "transitionDuration": 3,
+            "accessoryIsStateful": false
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Blinds",
+            "accessoryType": "windowcovering",
+            "windowCovering": {
+                "defaultState": "closed",
+                "transitionDuration": 3
+            },
+            "accessoryIsStateful": false
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
