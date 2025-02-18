@@ -251,3 +251,51 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
     "platform": "VirtualAccessoriesForHomebridge"
 }
 ```
+
+### Updating Sensor accessories
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Ping Sensor",
+            "accessoryType": "sensor",
+            "sensorType": "contact",
+            "sensorTrigger": "ping",
+            "pingTrigger": {
+                "host": "192.168.0.200",
+                "failureRetryCount": 3,
+                "isDisabled": false
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Ping Sensor",
+            "accessoryType": "sensor",
+            "sensor": {
+                "type": "contact",
+                "trigger": "ping"
+            },
+            "pingTrigger": {
+                "host": "192.168.0.200",
+                "failureRetryCount": 3,
+                "isDisabled": false
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}```
