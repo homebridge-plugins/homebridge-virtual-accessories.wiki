@@ -252,7 +252,73 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 }
 ```
 
+### Updating Switch accessories
+
+Example shown has both a reset timer and a companion sensor. Update your configuration based as appropriate.
+
+#### Old configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Switch",
+            "accessoryType": "switch",
+            "switchDefaultState": "off",
+            "accessoryIsStateful": false,
+            "accessoryHasResetTimer": true,
+            "accessoryHasCompanionSensor": true,
+            "resetTimer": {
+                "duration": 10,
+                "units": "seconds",
+                "isResettable": true
+            },
+            "companionSensor": {
+                "name": "My Companion Sensor",
+                "type": "contact"
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#### New configuration
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Switch",
+            "accessoryType": "switch",
+            "accessoryIsStateful": false,
+            "switch": {
+                "defaultState": "off",
+                "hasResetTimer": true,
+                "hasCompanionSensor": true
+            }
+            "resetTimer": {
+                "duration": 10,
+                "units": "seconds",
+                "isResettable": true
+            },
+            "companionSensor": {
+                "name": "My Companion Sensor",
+                "type": "contact"
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
 ### Updating Sensor accessories
+
+Example shown has ping trigger. Update your configuration based as appropriate.
 
 #### Old configuration
 
