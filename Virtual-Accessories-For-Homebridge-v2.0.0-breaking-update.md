@@ -41,6 +41,9 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 
 ## Configuration changes required for Virtual Accessories for Homebridge v2.0.0
 
+> [!Caution]
+The recommended way to update to Virtual Accessories for Homebridge v2.0.0 is to manually edit your configuration, click the "Save" button, **do not click the "Restart" button**, install plugin v2.0.0, and then restart Homebridge.
+
 ### Updating Doorbell accessories
 
 #### Old configuration
