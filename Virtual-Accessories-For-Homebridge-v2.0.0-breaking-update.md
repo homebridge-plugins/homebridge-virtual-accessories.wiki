@@ -320,7 +320,7 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 ### Updating Sensor accessories
 
 > [!Note]
-> Example shown has ping trigger. Update your configuration as appropriate.
+> Example shown has type "contact" and ping trigger. Update your configuration as appropriate.
 
 #### Old configuration
 
