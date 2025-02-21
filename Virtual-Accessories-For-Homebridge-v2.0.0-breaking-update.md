@@ -254,7 +254,8 @@ The affected accessories are: Doorbell, Garage Door, Lock, Sensor, Switch, Valve
 
 ### Updating Switch accessories
 
-Example shown has both a reset timer and a companion sensor. Update your configuration as appropriate.
+> [!Caution]
+> Example shown has both a reset timer and a companion sensor. Update your configuration as appropriate.
 
 #### Old configuration
 
@@ -318,7 +319,8 @@ Example shown has both a reset timer and a companion sensor. Update your configu
 
 ### Updating Sensor accessories
 
-Example shown has ping trigger. Update your configuration as appropriate.
+> [!Caution]
+> Example shown has ping trigger. Update your configuration as appropriate.
 
 #### Old configuration
 
