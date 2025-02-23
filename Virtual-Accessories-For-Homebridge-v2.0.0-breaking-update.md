@@ -304,7 +304,7 @@ The recommended way to update to Virtual Accessories for Homebridge v2.0.0 is to
                 "defaultState": "off",
                 "hasResetTimer": true,
                 "hasCompanionSensor": true
-            }
+            },
             "resetTimer": {
                 "duration": 10,
                 "units": "seconds",
