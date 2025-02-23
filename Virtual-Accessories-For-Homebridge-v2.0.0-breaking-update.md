@@ -114,10 +114,10 @@ The recommended way to update to Virtual Accessories for Homebridge v2.0.0 is to
             "accessoryID": "1234567",
             "accessoryName": "My Garage Door",
             "accessoryType": "garagedoor",
+            "accessoryIsStateful": false,
             "garageDoor": {
                 "defaultState": "closed"
             }
-            "accessoryIsStateful": false
         }
     ],
     "platform": "VirtualAccessoriesForHomebridge"
@@ -244,11 +244,11 @@ The recommended way to update to Virtual Accessories for Homebridge v2.0.0 is to
             "accessoryID": "1234567",
             "accessoryName": "My Blinds",
             "accessoryType": "windowcovering",
+            "accessoryIsStateful": false,
             "windowCovering": {
                 "defaultState": "closed",
                 "transitionDuration": 3
-            },
-            "accessoryIsStateful": false
+            }
         }
     ],
     "platform": "VirtualAccessoriesForHomebridge"
