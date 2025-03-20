@@ -22,11 +22,11 @@ The goal then is to create a more usable UI for entering complex timer durations
 
 The aim is to replace the current input UI fields of `duration value` and `duration units` ...
 
-<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/timer-duration-old.png" height="300" />
+<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/timer-duration-old.png" height="340" />
 
 .. with a more fine grained input system, where you can specify values for `days`, `hours`, `minutes`, and `seconds`.
 
-<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/timer-duration-new.png" height="300" />
+<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/timer-duration-new.png" height="480" />
 
 All fields will be required and, while it might be a bit annoying to have to enter 1 day, 0 hours, 0 minutes, 0 seconds, I think the one-time effort is worth the added ease of readability.
 The fields will be constrained to these value ranges:
