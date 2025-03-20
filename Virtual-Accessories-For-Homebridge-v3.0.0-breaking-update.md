@@ -22,7 +22,7 @@ The goal then is to create a more usable UI for entering complex timer durations
 
 ### Which accessories will be affected?
 
-The only affected accessory is Switch with a reset timer, both set and random durations.
+The only affected accessory is `Switch with a reset timer`, for both set duration and random duration.
 
 > [!Caution]
 > Before updating to Virtual Accessories For Homebridge v2.0.0, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
