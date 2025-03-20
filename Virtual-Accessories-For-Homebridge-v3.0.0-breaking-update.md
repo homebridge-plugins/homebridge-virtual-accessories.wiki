@@ -16,9 +16,9 @@
 
 ### Why is this breaking update happening?
 
-The current timer duration input is unwieldy. When entering the timer duration value, the user can select unit types of `days`, `hours`, `minutes`, or `seconds`. As long as the timer duration is a simple value like 2 days, 14 hours, 30 minutes, or similar, it works well. If the timer duration is more complex, like 2 days and 14 hours and 30 minutes, then this value must be expressed as minutes, or as 30 + (14 * 60) + (2 * 24 * 60) = 3750 minutes, and hope that the calculations are correct. Figuring out that 3750 minutes is 2 days and 14 hours and 30 minutes is simply unusable.
+The current timer duration input is problematic. When entering the timer duration value, the user can select unit types of `days`, `hours`, `minutes`, or `seconds`. As long as the timer duration is a simple value like 2 days, 14 hours, 30 minutes, or similar, it works well. If the timer duration is a more complex duration, like 2 days and 14 hours and 30 minutes, then this value must be expressed as minutes, or 30 + (14 * 60) + (2 * 24 * 60) = 3750 minutes. Fingers crossed, my calculations are correct, but if you're reaching for a calculator right now to check my math, you just made my point. To make matters worse, the difficulty in converting 3750 minutes to 2 days and 14 hours and 30 minutes makes this approach simply unusable.
 
-The goal then is to create a more usable UI for entering complex timer durations and more immediate to read the duration values.
+The goal then is to create a more usable UI for entering complex timer durations and be able to more easily understand the duration values.
 
 ### Which accessories will be affected?
 
