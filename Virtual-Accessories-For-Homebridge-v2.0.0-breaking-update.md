@@ -1,7 +1,7 @@
 <details>
   <summary>
     
-  ## Table Of Contents
+  ## 📝 Table Of Contents
 
   </summary>
 
@@ -255,6 +255,8 @@ The recommended way to update to Virtual Accessories for Homebridge v2.0.0 is to
 }
 ```
 
+#
+
 ### Updating Switch accessories
 
 > [!Note]
@@ -319,6 +321,8 @@ The recommended way to update to Virtual Accessories for Homebridge v2.0.0 is to
     "platform": "VirtualAccessoriesForHomebridge"
 }
 ```
+
+#
 
 ### Updating Sensor accessories
 
