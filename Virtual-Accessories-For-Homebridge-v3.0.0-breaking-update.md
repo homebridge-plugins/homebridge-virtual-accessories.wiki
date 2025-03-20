@@ -8,13 +8,8 @@
   - [Why is this breaking update happening?](#why-is-this-breaking-update-happening)
   - [Which accessories will be affected?](#which-accessories-will-be-affected)
   - [Configuration changes required for Virtual Accessories for Homebridge v3.0.0](#configuration-changes-required-for-virtual-accessories-for-homebridge-v300)
-    - [Updating Doorbell accessories](#updating-doorbell-accessories)
-    - [Updating Garage Door accessories](#updating-garage-door-accessories)
-    - [Updating Lock accessories](#updating-lock-accessories)
-    - [Updating Valve accessories](#updating-valve-accessories)
-    - [Updating Window Covering accessories](#updating-window-covering-accessories)
-    - [Updating Switch accessories](#updating-switch-accessories)
-    - [Updating Sensor accessories](#updating-sensor-accessories)
+    - [Updating Switch accessories with reset timer](#updating-switch-accessories-with-reset-timer)
+    - [Updating Switch accessories with random reset timer](#updating-switch-accessories-with-random-reset-timer)
 </details>
 
 ## <!-- Thin separator line -->
