@@ -40,7 +40,7 @@ Once the virtual device is created, it will be automatically registered with the
 
 ### Step 3: Create the Contact Sensor with Cron Schedule trigger
 
-In the plugin configuration, create a new Contact Sensor. Select the trigger as `Cron Schedule` and set the `Cron Pattern` to the desired schedule. The example pattern `*/5 * * * *` will trigger the sensor every 5 minutes. You can use [crontab guru](https://crontab.guru/) to help you generate the desired pattern (non-standard patterns are not supported).
+In the plugin configuration, create a new Contact Sensor. Select the trigger as `Cron Schedule` and set the `Cron Pattern` to the desired schedule. The example pattern `*/5 * * * *` will trigger the sensor every 5 minutes. You can use [crontab guru](https://crontab.guru/) to help you generate the desired pattern. Avoid non-standard patterns as they are not supported.
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/cron-schedule-config.png" width="700" /><p>
 
