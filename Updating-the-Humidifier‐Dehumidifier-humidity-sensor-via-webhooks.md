@@ -11,7 +11,7 @@
   - [Step 1: Enable the Webhook Service](#step-1-enable-the-webhook-service)
   - [Step 2: Create the virtual Humidifier/Dehumidifier accessory](#step-2-create-the-virtual-humidifierdehumidifier-accessory)
   - [Step 3: Create the Contact Sensor with Cron Schedule trigger](#step-3-create-the-contact-sensor-with-cron-schedule-trigger)
-  - [Step 4:](#step-4)
+  - [Step 4: Create the HomeKit automation](#step-4-create-the-homekit-automation)
 </details>
 
 ## <!-- Thin separator line -->
@@ -46,4 +46,7 @@ In the plugin configuration, create a new Contact Sensor. Select the trigger as 
 
 Every time the sensor is triggered, an event is published to the logs. If you find that your chosen schedule is causing a lot of "noise" in your logs, you can suppress publishing the event by selecting the `Disable Trigger Event Logging` option.
 
-### Step 4:
+### Step 4: Create the HomeKit automation
+
+This is where everything comes together. 
+
