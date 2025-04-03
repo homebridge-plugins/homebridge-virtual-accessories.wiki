@@ -1,6 +1,8 @@
 ### Welcome to the Virtual Accessories For Homebridge wiki!
 
-Here you will find additional documentation, like guides to update your configuration when updating to breaking versions of the plugin:
+Here you will find additional documentation, like guides to update your configuration when updating to breaking versions of the plugin.
+
+## <!-- Thin separator line -->
 
 ### Guides for breaking updates
 
