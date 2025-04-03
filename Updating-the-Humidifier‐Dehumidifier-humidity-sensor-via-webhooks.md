@@ -5,7 +5,7 @@
 
   </summary>
 
-  - [Triggering the virtual Humidifier/Dehumidifier relative humidity sensor](#triggering-the-virtual-humidifierdehumidifier-relative-humidity-sensor)
+  - [Updating the virtual Humidifier/Dehumidifier relative humidity sensor](#updating-the-virtual-humidifierdehumidifier-relative-humidity-sensor)
   - [Step 1: Enable the webhook service](#step-1-enable-the-webhook-service)
   - [Step 2:](#step-2)
   - [Step 3:](#step-3)
@@ -14,7 +14,7 @@
 
 ## <!-- Thin separator line -->
 
-### Triggering the virtual Humidifier/Dehumidifier relative humidity sensor
+### Updating the virtual Humidifier/Dehumidifier relative humidity sensor
 
 The Humidifier/Dehumidifier accessory exposes a humidity sensor. The virtual Humidifier/Dehumidifier accessory, though, does not have a humidity sensor. However, the logic is there to trigger the accessory state based on the humidity level, based on the defined threshold values and capabilities supported. So if the humidity rises above the dehumidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to dehumidifying. If the humidity drops below the humidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to humidifying.
 
