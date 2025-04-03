@@ -1,6 +1,6 @@
 ### Welcome to the Virtual Accessories For Homebridge wiki!
 
-Here you will find additional documentation, like guides to update your configuration when updating to breaking versions of the plugin.
+Here you will find additional documentation, like guides to update your configuration when updating to breaking versions of the plugin, or how-to guides.
 
 ## <!-- Thin separator line -->
 
@@ -10,7 +10,9 @@ Here you will find additional documentation, like guides to update your configur
 
 📝 [Virtual Accessories For Homebridge v3.0.0 breaking update](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Virtual-Accessories-For-Homebridge-v3.0.0-breaking-update)
 
-### Guides
+## <!-- Thin separator line -->
+
+### How-to guides
 
 📝 [Updating the Humidifier‐Dehumidifier humidity sensor via webhooks](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Updating-the-Humidifier%E2%80%90Dehumidifier-humidity-sensor-via-webhooks)
 
