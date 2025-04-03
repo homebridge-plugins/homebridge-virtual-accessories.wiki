@@ -8,9 +8,9 @@
   </summary>
 
   - [Updating the virtual Humidifier/Dehumidifier relative humidity sensor](#updating-the-virtual-humidifierdehumidifier-relative-humidity-sensor)
-  - [Step 1: Enable the webhook service](#step-1-enable-the-webhook-service)
-  - [Step 2: Create a virtual accessory](#step-2-create-a-virtual-accessory)
-  - [Step 3:](#step-3)
+  - [Step 1: Enable the Webhook Service](#step-1-enable-the-webhook-service)
+  - [Step 2: Create the virtual Humidifier/Dehumidifier accessory](#step-2-create-the-virtual-humidifierdehumidifier-accessory)
+  - [Step 3: Create the Contact Sensor with Cron Schedule trigger](#step-3-create-the-contact-sensor-with-cron-schedule-trigger)
   - [Step 4:](#step-4)
 </details>
 
@@ -24,13 +24,13 @@ So what does all this mean? If you have a separate humidity sensor or have a Hom
 
 A recent example is the user that requested the virtual Humidifier/Dehumidifier accessory to control a SwitchBot device that turned on and off a dumb dehumidifier device. While this wiki document was written with that particular case in mind, you can adapt this to similar cases.
 
-### Step 1: Enable the webhook service
+### Step 1: Enable the Webhook Service
 
 In the plugin configuration, expand the `Sensor Webhooks` section and select `Enabled`. You can enter a custom port on leave the field empty and let the plugin use the default port `60221`. Please ensure that no other process is using the chosen port.
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/enable-sensor-webhooks.png" width="700" /><p>
 
-### Step 2: Create a virtual accessory
+### Step 2: Create the virtual Humidifier/Dehumidifier accessory
 
 In the plugin configuration, create a new Humidifier/Dehumidifier accessory. The `Humidifier Threshold` and `Dehumidifier Threshold` values will control when the virtual accessory will switch state to `humidifying` and `dehumidifying`.
 
@@ -38,6 +38,12 @@ In the plugin configuration, create a new Humidifier/Dehumidifier accessory. The
 
 Once the virtual device is created, it will be automatically registered with the `Webhook Service`. This will enable you to update the virtual humidity sensor via a web call.
 
-### Step 3:
+### Step 3: Create the Contact Sensor with Cron Schedule trigger
+
+In the plugin configuration, create a new Contact Sensor. Select the trigger as `Cron Schedule` and set the `Cron Pattern` to the desired schedule. The example pattern `*/5 * * * *` will trigger the sensor every 5 minutes. You can use [crontab guru](https://crontab.guru/) to help you generate the desired pattern (non-standard patterns are not supported).
+
+<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/cron-schedule-config.png" width="700" /><p>
+
+Every time the sensor is triggered, an event is published to the logs. If you find that your chosen schedule is causing a lot of "noise" in your logs, you can suppress publishing the event by selecting the `Disable Trigger Event Logging` option.
 
 ### Step 4:
