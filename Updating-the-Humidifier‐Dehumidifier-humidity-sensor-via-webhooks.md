@@ -73,4 +73,4 @@ Make sure to double check that the web request is setup correctly:
 
 Finally, test the automation shortcut. You should see the humidity value of the virtual humidifier/dehumidifier accessory get updated in the Home app. If the virtual humidifier/dehumidifier accessory is turned on and the provided humidity value is outside the threshold values, the virtual accessory will switch to the appropriate running state.
 
-**Note: Do not control the virtual accessory from the Homebridge UI** as the UI does not properly implement the power state (`on/off`) and the running state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
+**Note: Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the running state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
