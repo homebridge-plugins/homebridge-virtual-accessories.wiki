@@ -59,7 +59,9 @@ Create a new automation selecting the sensor created in `Step 3` as the trigger,
 
 Modify the text that populates the `URL` variable to use the IP address of your Homebridge server and the port number you entered in Step 1. If you did not enter a custom port number, then use the default value of `60221`.<br>
 Modify the text that populated the `accessoryID` variable to use the Id of the accessory you created in Step 2.<br>
-Get the `Current Relative Humidity` from the real humidity sensor (creatively named `Humidity Sensor` in the example above).<br>
+Get the `Current Relative Humidity` from the real humidity sensor
+> [!NOTE]
+> I realized after I finished this document that the sensor is (creatively) named `Humidity Sensor` in the example above and `My Cron Schedule` in Step 2). Although they are named differently, they are the same sensor. At some point I will fix the screen shots.
 Make sure to double check that the web request is setup correctly:
 - Select the `Method` of the web request
   - `POST`
@@ -73,4 +75,5 @@ Make sure to double check that the web request is setup correctly:
 
 Finally, test the automation shortcut. You should see the humidity value of the virtual humidifier/dehumidifier accessory get updated in the Home app. If the virtual humidifier/dehumidifier accessory is turned on and the provided humidity value is outside the threshold values, the virtual accessory will switch to the appropriate operating state.
 
-**Note: Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the operating state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
+> [!IMPORTANT]
+> **Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the operating state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
