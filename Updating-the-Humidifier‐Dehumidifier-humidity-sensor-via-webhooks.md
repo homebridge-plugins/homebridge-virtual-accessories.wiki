@@ -16,11 +16,13 @@
 
 ### Updating the virtual Humidifier/Dehumidifier relative humidity sensor
 
-The Humidifier/Dehumidifier accessory exposes a readonly humidity sensor. The virtual Humidifier/Dehumidifier accessory, though, only has a virtual humidity sensor, not a real one. However, the plugin is designed to trigger the accessory state based on the virtual humidity sensor level. The operating state will switch based on the defined threshold values and capabilities supported. So if the humidity rises above the dehumidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `dehumidifying`. If the humidity drops below the humidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `humidifying`.
+The Humidifier/Dehumidifier accessory exposes a readonly humidity sensor. While the virtual Humidifier/Dehumidifier accessory only has a virtual humidity sensor, not a real one, the plugin is designed to trigger the state of the virtual accessory based on the virtual humidity sensor level. The operating state will switch based on the user specified threshold values and the capabilities supported (humidifier-only, dehumidifier-only, humidifier & dehumidifier). So if the virtual humidity level rises above the dehumidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `dehumidifying`. If the virtual humidity drops below the humidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `humidifying`.
 
-So why does this matter if the humidity sensor is a virtual sensor? If you have a real humidity sensor or have a HomePod mini (which has an on-board humidity sensor), you can link the real sensor to the virtual Humidifier/Dehumidifier accessory sensor. The virtual device switching state can then be used to trigger a HomeKit automation to control other devices.
+So why does this matter if the humidity sensor is a virtual and not real? If you have a real humidity sensor or have a HomePod mini (which has an on-board humidity sensor), you can link the real sensor to the virtual Humidifier/Dehumidifier accessory sensor. The virtual device switching state can then be used to trigger a HomeKit automation to control other devices.
 
-An example is a user that recently requested the virtual Humidifier/Dehumidifier accessory so that he could control a SwitchBot device that turns on and off a dumb dehumidifier device. While this wiki document was written with that particular case in mind, you can adapt this to your particular situation.
+This was created to improve the experience for a user that recently requested the virtual Humidifier/Dehumidifier accessory. He wanted to have a Humidifier/Dehumidifier tile in the Home app and use the virtual device to control the SwitchBot device that turns on and off a dumb dehumidifier. I thought it would be fun to provide to take the experience a step further.
+
+While this wiki document was written with that particular case in mind, feel free to adapt this to your particular situation or create your own automations.
 
 ### Step 1: Enable the Webhook Service
 
