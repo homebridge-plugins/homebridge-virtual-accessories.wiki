@@ -57,9 +57,9 @@ Create a new automation selecting the sensor created in `Step 3` as the trigger,
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/automation-shortcut-1.png" width="350" />
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/automation-shortcut-2.png" width="350" /><p>
 
-Modify the text that populates the `URL` variable to use the IP address of your Homebridge server and the port number you entered in Step 1. If you did not enter a custom port number, then use the default value of `60221`.<hr>
-Modify the text that populated the `accessoryID` variable to use the Id of the accessory you created in Step 2.<hr>
-Get the `Current Relative Humidity` from the real humidity sensor<hr>
+Modify the text that populates the `URL` variable to use the IP address of your Homebridge server and the port number you entered in Step 1. If you did not enter a custom port number, then use the default value of `60221`.<br>
+Modify the text that populated the `accessoryID` variable to use the Id of the accessory you created in Step 2.<br>
+Get the `Current Relative Humidity` from the real humidity sensor<br>
 Make sure to double check that the web request is setup as shown above:
 - Select the `Method` of the web request as
   - `Post`
