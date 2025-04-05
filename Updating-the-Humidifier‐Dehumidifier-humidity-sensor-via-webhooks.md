@@ -48,5 +48,13 @@ Every time the sensor is triggered, an event is published to the logs. If you fi
 
 ### Step 4: Create the HomeKit automation
 
-This is where everything comes together. 
+This is where everything comes together.
 
+<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/new-automation.png" width="350" /><p>
+
+Create a new automation selecting the sensor created in `Step 3` as the trigger, then convert the automation to a shortcut. 
+
+<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/automation-shortcut-1.png" width="350" />
+<img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/automation-shortcut-2.png" width="350" /><p>
+
+Create the shortcut as shown above, making sure that the values for `URL` and `Port` match the values set up in Step 1. If you did not set a custom port, then use the default value of `60221`.
