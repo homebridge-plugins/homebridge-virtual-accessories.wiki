@@ -61,7 +61,7 @@ Modify the text that populates the `URL` variable to use the IP address of your 
 Modify the text that populated the `accessoryID` variable to use the Id of the accessory you created in Step 2.<br>
 Get the `Current Relative Humidity` from the real humidity sensor
 > [!NOTE]
-> I realized after I finished this document that the sensor is (creatively) named `Humidity Sensor` in the example above and `My Cron Schedule` in Step 2). Although they are named differently, they are the same sensor. At some point I will fix the screen shots.
+> I realized after I finished this document that the sensor is (creatively) named `Humidity Sensor` in the example above and `My Cron Schedule` in Step 2. Although they are named differently, they are the same sensor. At some point I will fix the screen shots.
 Make sure to double check that the web request is setup correctly:
 - Select the `Method` of the web request
   - `POST`
