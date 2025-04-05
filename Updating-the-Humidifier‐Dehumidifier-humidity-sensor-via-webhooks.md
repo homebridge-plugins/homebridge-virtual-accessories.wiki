@@ -71,6 +71,6 @@ Make sure to double check that the web request is setup correctly:
   - `id` - <the Id of the accessory you created in Step 2>
   - `value` - <the humidity level read from the real sensor>
 
-Finally, test the automation shortcut. You should see the humidity value of the virtual humidifier/dehumidifier accessory get updated in the Home app. If the virtual humidifier/dehumidifier accessory is turned on and the provided humidity value is outside the threshold values, the virtual accessory will switch to the appropriate running state.
+Finally, test the automation shortcut. You should see the humidity value of the virtual humidifier/dehumidifier accessory get updated in the Home app. If the virtual humidifier/dehumidifier accessory is turned on and the provided humidity value is outside the threshold values, the virtual accessory will switch to the appropriate operating state.
 
-**Note: Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the running state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
+**Note: Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the operating state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
