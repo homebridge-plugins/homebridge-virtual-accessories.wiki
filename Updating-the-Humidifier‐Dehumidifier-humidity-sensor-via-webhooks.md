@@ -52,9 +52,23 @@ This is where everything comes together.
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/new-automation.png" width="350" /><p>
 
-Create a new automation selecting the sensor created in `Step 3` as the trigger, then convert the automation to a shortcut. 
+Create a new automation selecting the sensor created in `Step 3` as the trigger, then convert the automation to a shortcut. Create the shortcut as shown below.
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/automation-shortcut-1.png" width="350" />
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/automation-shortcut-2.png" width="350" /><p>
 
-Create the shortcut as shown above, making sure that the values for `URL` and `Port` match the values set up in Step 1. If you did not set a custom port, then use the default value of `60221`.
+Modify the text that populates the `URL` variable to use the IP address of your Homebridge server and the port number you entered in Step 1. If you did not enter a custom port number, then use the default value of `60221`.<hr>
+Modify the text that populated the `accessoryID` variable to use the Id of the accessory you created in Step 2.<hr>
+Get the `Current Relative Humidity` from the real humidity sensor<hr>
+Make sure to double check that the web request is setup as shown above:
+- Select the `Method` of the web request as
+  - `Post`
+- Add a header to indicate that the web request is sending a json payload
+  - `Content-Type` - `application/json`
+- Select the `Request Body` of the web request as
+  - `JSON`
+- Add the request fields to the body of the web request
+  - `id` - <the Id of the accessory you created in Step 2>
+  - `value` - <the humidity level read from the real sensor>
+
+Test the automation shortcut and in the Home app you should see the humidity value of the virtual humidifier/dehumidifier accessory get updated. If the virtual humidifier/dehumidifier accessory is turned on and the humidity value is outside the threshold values, the virtual accessory should switch to the correct running state. **Do not control the virtual accessory from Homebridge** as the Homebridge UI does not properly implement the power state (`on/off`) and the running state (`auto/humidifying/dehumidifying/idle`).
