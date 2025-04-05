@@ -16,11 +16,11 @@
 
 ### Updating the virtual Humidifier/Dehumidifier relative humidity sensor
 
-The Humidifier/Dehumidifier accessory exposes a humidity sensor. The virtual Humidifier/Dehumidifier accessory, though, does not have a humidity sensor. However, the logic is there to trigger the accessory state based on the humidity level, based on the defined threshold values and capabilities supported. So if the humidity rises above the dehumidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `dehumidifying`. If the humidity drops below the humidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `humidifying`.
+The Humidifier/Dehumidifier accessory exposes a readonly humidity sensor. The virtual Humidifier/Dehumidifier accessory, though, only has a virtual humidity sensor, not a real one. However, the plugin is designed to trigger the accessory state based on the virtual humidity sensor level. The operating state will switch based on the defined threshold values and capabilities supported. So if the humidity rises above the dehumidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `dehumidifying`. If the humidity drops below the humidifying threshold value, the virtual Humidifier/Dehumidifier accessory will switch state to `humidifying`.
 
-So what does all this mean? If you have a separate humidity sensor or have a HomePod mini (which has a humidity sensor on-board), you can link the real sensor to the virtual Humidifier/Dehumidifier accessory sensor. The virtual device switching state can be used to trigger a HomeKit automation to control another device.
+So why does this matter if the humidity sensor is a virtual sensor? If you have a real humidity sensor or have a HomePod mini (which has an on-board humidity sensor), you can link the real sensor to the virtual Humidifier/Dehumidifier accessory sensor. The virtual device switching state can then be used to trigger a HomeKit automation to control other devices.
 
-A recent example is the user that requested the virtual Humidifier/Dehumidifier accessory to control a SwitchBot device that turned on and off a dumb dehumidifier device. While this wiki document was written with that particular case in mind, you can adapt this to similar cases.
+An example is a user that recently requested the virtual Humidifier/Dehumidifier accessory so that he could control a SwitchBot device that turns on and off a dumb dehumidifier device. While this wiki document was written with that particular case in mind, you can adapt this to your particular situation.
 
 ### Step 1: Enable the Webhook Service
 
