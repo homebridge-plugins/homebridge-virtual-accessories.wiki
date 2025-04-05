@@ -61,14 +61,16 @@ Modify the text that populates the `URL` variable to use the IP address of your 
 Modify the text that populated the `accessoryID` variable to use the Id of the accessory you created in Step 2.<br>
 Get the `Current Relative Humidity` from the real humidity sensor (creatively named `Humidity Sensor` in the example above).<br>
 Make sure to double check that the web request is setup correctly:
-- Select the `Method` of the web request as
-  - `Post`
-- Add a header to indicate that the web request is sending a json payload
+- Select the `Method` of the web request
+  - `POST`
+- Add a header to the web request to indicate that the payload is a json data structure
   - `Content-Type` - `application/json`
-- Select the `Request Body` of the web request as
+- Select the `Request Body` of the web request (this will assemble the json for you with the fields defined below)
   - `JSON`
 - Add the request fields to the body of the web request
   - `id` - <the Id of the accessory you created in Step 2>
   - `value` - <the humidity level read from the real sensor>
 
-Test the automation shortcut and in the Home app you should see the humidity value of the virtual humidifier/dehumidifier accessory get updated. If the virtual humidifier/dehumidifier accessory is turned on and the humidity value is outside the threshold values, the virtual accessory should switch to the correct running state. **Do not control the virtual accessory from Homebridge** as the Homebridge UI does not properly implement the power state (`on/off`) and the running state (`auto/humidifying/dehumidifying/idle`).
+Finally, test the automation shortcut. You should see the humidity value of the virtual humidifier/dehumidifier accessory get updated in the Home app. If the virtual humidifier/dehumidifier accessory is turned on and the provided humidity value is outside the threshold values, the virtual accessory will switch to the appropriate running state.
+
+**Note: Do not control the virtual accessory from the Homebridge UI** as the UI does not properly implement the power state (`on/off`) and the running state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
