@@ -20,7 +20,7 @@ The Humidifier/Dehumidifier accessory exposes a readonly humidity sensor. While 
 
 So why does this matter if the humidity sensor is a virtual and not real? If you have a real humidity sensor or have a HomePod mini (which has an on-board humidity sensor), you can link the real sensor to the virtual Humidifier/Dehumidifier accessory sensor. The virtual device switching state can then be used to trigger a HomeKit automation to control other devices.
 
-This was created to improve the experience for a user that recently requested the virtual Humidifier/Dehumidifier accessory. He wanted to have a Humidifier/Dehumidifier tile in the Home app and use the virtual accessory to control the SwitchBot device that turns on and off a dumb dehumidifier. I thought it would be fun to provide this to take his experience a step further.
+This was created to improve the experience for a user that recently requested the virtual Humidifier/Dehumidifier accessory. He wanted to have a Humidifier/Dehumidifier tile in the Home app and use the virtual accessory to control the SwitchBot device that turns on and off a dumb dehumidifier. I thought it would be fun to provide this to take his experience a step further. If it's not fun, what's the point, right?
 
 While this wiki document was written with that particular case in mind, feel free to adapt this to your particular situation or create your own automations.
 
