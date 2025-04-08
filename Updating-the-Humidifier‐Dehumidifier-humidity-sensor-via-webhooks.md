@@ -42,6 +42,9 @@ Once the virtual device is created, it will be automatically registered with the
 
 In the plugin configuration, create a new Contact Sensor. You can select any sensor type, but you may want to avoid `critical` sensors. Select the sensor trigger as `Cron Schedule` and set the `Cron Pattern` to the desired schedule. The example pattern `*/5 * * * *` will trigger the sensor every 5 minutes, thereby updating the virtual sensor every 5 minutes. You can use [crontab guru](https://crontab.guru/) to help you generate the desired pattern, however avoid non-standard patterns as they are not supported.
 
+> [!IMPORTANT]
+> **Each accessory must have it's own unique accessory ID.** The IDs displayed in the screenshots are just for example purposes. Do not reuse the same accessory ID for the virtual Humidifier/Dehumidifier and the virtual Contact Sensor.
+
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/cron-schedule-config.png" width="700" /><p>
 
 Every time the sensor is triggered, an event is published to the logs. If you find that your chosen schedule is causing a lot of "noise" in your logs, you can suppress publishing the event by selecting the `Disable Trigger Event Logging` option.
@@ -75,6 +78,3 @@ Finally, test the automation shortcut. You should see the humidity value of the 
 
 > [!IMPORTANT]
 > **Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the operating state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
-
-> [!IMPORTANT]
-> **Each accessory must have it's own unique accessory ID.** The values displayed on the screenshots above are just example values to show the necessary steps. Do not reuse the same accessory ID for the virtual Humidifier/Dehumidifier and the virtual Contact Sensor.
