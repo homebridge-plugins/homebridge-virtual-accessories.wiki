@@ -75,3 +75,6 @@ Finally, test the automation shortcut. You should see the humidity value of the 
 
 > [!IMPORTANT]
 > **Do not control the virtual accessory from the Homebridge UI** as it does not properly implement the power state (`on/off`) and the operating state (`auto/humidifying/dehumidifying/idle`). A ticket has been opened to update the UI.
+
+> [!IMPORTANT]
+> **Each accessory must have it's own unique accessory ID.** The values displayed on the screenshots above are just example values to show the necessary steps. Do not reuse the same accessory ID for the virtual Humidifier/Dehumidifier and the virtual Contact Sensor.
