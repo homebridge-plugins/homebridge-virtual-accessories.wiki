@@ -10,7 +10,7 @@ Here you will find additional documentation, like guides to update your configur
 
 📝 [Virtual Accessories For Homebridge v3.0.0 breaking update](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Virtual-Accessories-For-Homebridge-v3.0.0-breaking-update)
 
-📝 [Virtual Accessories For Homebridge v3.5.11 breaking update for Valve accessory](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Virtual-Accessories-For-Homebridge-v3.5.11-breaking-update-for-Valve-accessory)
+📝 [Virtual Accessories For Homebridge v3.5.13 breaking update for Valve accessory](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Virtual-Accessories-For-Homebridge-v3.5.13-breaking-update-for-Valve-accessory)
 
 ## <!-- Thin separator line -->
 
