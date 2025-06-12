@@ -17,7 +17,7 @@
 
 The current Valve runtime input is not user friendly. When entering the Valve runtime value, the user can can only enter values in units of `seconds`. The maximum value allowed by HomeKit is 1 hour, which is 3600 seconds. This is not a problem until you want to enter 30 minutes and 45 seconds, or (30 * 60) + 45 = 1845 seconds. Fingers crossed, my calculations are correct, but if you are reaching for a calculator right now to check my math, you just made my point. To make matters worse, the difficulty in converting 1845 seconds to 30 minutes and 45 seconds makes this approach borderline unusable.
 
-The goal then is to create a more usable UI for entering complex Valve runtimes and be able to more easily understand the runtime values.
+The goal then is to create a more usable UI for entering complex Valve runtime valves and be able to more easily understand the runtime values.
 
 The aim is to replace the current input UI fields of `runtime`
 
