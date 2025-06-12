@@ -7,7 +7,7 @@
 
   - [Why is this breaking update happening?](#why-is-this-breaking-update-happening)
   - [Which accessories will be affected?](#which-accessories-will-be-affected)
-  - [Configuration changes required for Virtual Accessories for Homebridge v3.5.11](#configuration-changes-required-for-virtual-accessories-for-homebridge-v3511)
+  - [Configuration changes required for Virtual Accessories for Homebridge v3.5.13](#configuration-changes-required-for-virtual-accessories-for-homebridge-v3513)
     - [Updating Valve accessories](#updating-valve-accessories)
 </details>
 
@@ -42,10 +42,10 @@ The only affected accessory is `Valve`.
 > 
 > <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/keepaccessories.png" height="240" />
 
-## Configuration changes required for Virtual Accessories for Homebridge v3.5.11
+## Configuration changes required for Virtual Accessories for Homebridge v3.5.13
 
 > [!Caution]
-The recommended way to update to Virtual Accessories for Homebridge v3.5.11 is to manually edit your configuration, click the "Save" button, **do not click the "Restart" button**, install plugin v3.5.11, and then restart Homebridge.
+The recommended way to update to Virtual Accessories for Homebridge v3.5.13 is to manually edit your configuration, click the "Save" button, **do not click the "Restart" button**, install plugin v3.5.13, and then restart Homebridge.
 
 ### Updating Valve accessories
 
