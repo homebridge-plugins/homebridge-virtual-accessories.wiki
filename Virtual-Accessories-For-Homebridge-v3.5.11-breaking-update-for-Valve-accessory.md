@@ -23,7 +23,7 @@ The aim is to replace the current input UI field `runtime` ...
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/valve-timer-duration-old.png" height="340" />
 
-.. with a more fine grained input system, where you can specify values for `minutes`, and `seconds`.
+... with a more fine grained input system, where you can specify values for `minutes`, and `seconds`.
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/valve-timer-duration-new.png" height="500" />
 
