@@ -19,7 +19,7 @@ The current Valve runtime input is not user friendly. When entering the Valve ru
 
 The goal then is to create a more usable UI for entering complex Valve runtime valves and be able to more easily understand the runtime values.
 
-The aim is to replace the current input UI fields of `runtime`
+The aim is to replace the current input UI field `runtime` ...
 
 <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/wiki/valve-timer-duration-old.png" height="340" />
 
