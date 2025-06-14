@@ -84,7 +84,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 
 ### Examples
 
-#### Armed-Away
+#### Armed-Away default state
 
 ```json
 {
@@ -107,7 +107,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 }
 ```
 
-#### Armed-Night
+#### Armed-Night default state
 
 ```json
 {
@@ -119,7 +119,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
             "accessoryType": "securitysystem",
             "securitySystem": {
                 "armedModes": [
-                    "Night",                 <== contains "Night"
+                    "Night"                  <== contains "Night"
                 ],
                 "defaultState": "armednight"
             }
@@ -129,7 +129,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 }
 ```
 
-#### Armed-Stay
+#### Armed-Stay default state
 
 ```json
 {
@@ -142,10 +142,33 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
             "securitySystem": {
                 "armedModes": [
                     "Away",
-                    "Night"
-                    "Stay",                  <== contains "Stay"
+                    "Night",
+                    "Stay"                   <== contains "Stay"
                 ],
                 "defaultState": "armedstay"
+            }
+        }
+    ],
+    "platform": "VirtualAccessoriesForHomebridge"
+}
+```
+
+#### Disarmed default state
+
+```json
+{
+    "name": "Virtual Accessories Platform",
+    "devices": [
+        {
+            "accessoryID": "1234567",
+            "accessoryName": "My Security System",
+            "accessoryType": "securitysystem",
+            "securitySystem": {
+                "armedModes": [
+                    "Night",                 <== requires minimum of one armed mode
+                    "Stay"
+                ],
+                "defaultState": "disarmed"
             }
         }
     ],
