@@ -19,7 +19,7 @@ The Security System accessory is adding the new required field `Available Armed 
 
 ### Which accessories will be affected?
 
-The only affected accessory is `Valve`.
+The only affected accessory is `Security System`.
 
 > [!Caution]
 > Before updating to Virtual Accessories For Homebridge v3.5.16, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
