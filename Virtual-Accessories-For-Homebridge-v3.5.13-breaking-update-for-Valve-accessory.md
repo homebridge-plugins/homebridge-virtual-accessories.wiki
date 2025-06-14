@@ -38,7 +38,7 @@ The fields will be constrained to these value ranges:
 The only affected accessory is `Valve`.
 
 > [!Caution]
-> Before updating to Virtual Accessories For Homebridge v3.0.0, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
+> Before updating to Virtual Accessories For Homebridge v3.5.13, make sure to toggle the Keep Accessories Of Uninstalled Plugins option to on. This setting is in the Settings screen, Startup & Environment section:
 > 
 > <img src="https://github.com/justjam2013/homebridge-virtual-accessories/blob/latest/assets/keepaccessories.png" height="240" />
 
