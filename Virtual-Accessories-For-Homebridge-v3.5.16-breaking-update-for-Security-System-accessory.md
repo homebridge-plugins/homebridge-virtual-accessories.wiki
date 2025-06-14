@@ -44,9 +44,6 @@ The recommended way to update to Virtual Accessories for Homebridge v3.5.16 is t
             "accessoryName": "My Security System",
             "accessoryType": "securitysystem",
             "securitySystem": {
-                "armedModes": [
-                    "Away"
-                ],
                 "defaultState": "disarmed"
             }
         }
