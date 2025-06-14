@@ -89,4 +89,5 @@ The recommended way to update to Virtual Accessories for Homebridge v3.5.13 is t
         }
     ],
     "platform": "VirtualAccessoriesForHomebridge"
-}```
+}
+```
