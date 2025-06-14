@@ -84,7 +84,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 
 ### Examples
 
-#### "Away" configuration
+#### Armed-Away
 
 ```json
 {
@@ -107,7 +107,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 }
 ```
 
-#### "Night" configuration
+#### Armed-Night
 
 ```json
 {
@@ -129,7 +129,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 }
 ```
 
-#### "Stay" configuration
+#### Armed-Stay
 
 ```json
 {
