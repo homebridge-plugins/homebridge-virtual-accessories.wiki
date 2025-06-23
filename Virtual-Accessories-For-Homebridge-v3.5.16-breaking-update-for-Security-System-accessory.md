@@ -15,7 +15,7 @@
 
 ### Why is this breaking update happening?
 
-The Security System accessory is adding the new required field `Available Armed States`. HomeKit allows armed states of "Away", "Home", and "Stay", however not all security systems support all modes. Now Virtual Accessories for Homebridge provides the ability to select which armed modes are available.
+The Security System accessory is adding the new required field `Available Armed States`. HomeKit allows armed states of "Away", "Home", and "Home", however not all security systems support all modes. Now Virtual Accessories for Homebridge provides the ability to select which armed modes are available.
 
 ### Which accessories will be affected?
 
@@ -79,7 +79,7 @@ The recommended way to update to Virtual Accessories for Homebridge v3.5.16 is t
 For each value of `defaultState`, this is what `armedModes` must contain:<br>
 `"defaultState": "armedaway"  ==> "armedModes": [ "Away" ]`<br>
 `"defaultState": "armednight" ==> "armedModes": [ "Night" ]`<br>
-`"defaultState": "armedstay"  ==> "armedModes": [ "Home" ]` (this is a quirk of Homekit, that uses Home to display the 'armed stay' mode)<br>
+`"defaultState": "armedstay"  ==> "armedModes": [ "Home" ]` (this is a weirdness of HomeKit, that uses "Home" to display the "armed stay" mode)<br>
 `"defaultState": "disabled"   ==> "armedModes": [ <minimum of any one mode> ]`<br>
 
 ### Examples
@@ -129,7 +129,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
 }
 ```
 
-#### Armed-Stay default state
+#### Armed-Stay (Home) default state
 
 ```json
 {
@@ -166,7 +166,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
             "securitySystem": {
                 "armedModes": [
                     "Night",                 <== requires minimum of one armed mode
-                    "Stay"
+                    "Home"
                 ],
                 "defaultState": "disarmed"
             }
