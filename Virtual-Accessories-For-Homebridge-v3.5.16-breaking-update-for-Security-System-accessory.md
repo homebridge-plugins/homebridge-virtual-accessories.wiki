@@ -79,7 +79,7 @@ The recommended way to update to Virtual Accessories for Homebridge v3.5.16 is t
 For each value of `defaultState`, this is what `armedModes` must contain:<br>
 `"defaultState": "armedaway"  ==> "armedModes": [ "Away" ]`<br>
 `"defaultState": "armednight" ==> "armedModes": [ "Night" ]`<br>
-`"defaultState": "armedstay"  ==> "armedModes": [ "Stay" ]`<br>
+`"defaultState": "armedstay"  ==> "armedModes": [ "Home" ]` (this is a quirk of Homekit, that uses Home to display the 'armed stay' mode)<br>
 `"defaultState": "disabled"   ==> "armedModes": [ <minimum of any one mode> ]`<br>
 
 ### Examples
@@ -143,7 +143,7 @@ For each value of `defaultState`, this is what `armedModes` must contain:<br>
                 "armedModes": [
                     "Away",
                     "Night",
-                    "Stay"                   <== contains "Stay"
+                    "Home"                   <== contains "Home"
                 ],
                 "defaultState": "armedstay"
             }
