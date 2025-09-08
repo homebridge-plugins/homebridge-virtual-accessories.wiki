@@ -14,6 +14,8 @@ Here you will find additional documentation, like guides to update your configur
 
 📝 [Virtual Accessories For Homebridge v3.5.16 breaking update for Security System accessory](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Virtual-Accessories-For-Homebridge-v3.5.16-breaking-update-for-Security-System-accessory)
 
+📝 [Virtual Accessories For Homebridge v3.9.2 breaking update for Security System accessory](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Virtual-Accessories-For-Homebridge-v3.9.2-breaking-update-for-Security-System-accessory)
+
 ## <!-- Thin separator line -->
 
 ### How-to guides
