@@ -16,7 +16,7 @@
 
 ### Updating Node.js
 
-You can skip this section if your Homebridge instance is running inside the Homebridge Docker image, as each Docker image will have the appropriate versions of Node.js and NPM preinstalled. If your Homebridge instance is running on any other platform, you will also need to update to the required version of NPM, along with any Node.js updates.
+If your Homebridge instance is running inside the Homebridge Docker image and you are not manually updating the Node.js version, you can skip this section. If your Homebridge instance is running on any other platform, you will also need to ensure that you have the required version of NPM for your installed Node.js version.
 
 The following is a quick reference for upgrading NPM, not an exhaustive guide. If you have any issues with upgrading NPM, please refer to the official [npm docs](https://docs.npmjs.com/try-the-latest-stable-version-of-npm).
 
