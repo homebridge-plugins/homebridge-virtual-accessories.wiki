@@ -41,7 +41,7 @@ or
 
 ```npm -v```
 
-### How to update MPM
+### How to update NPM
 
 ```npm install -g npm```
 
