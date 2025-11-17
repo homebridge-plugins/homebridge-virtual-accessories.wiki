@@ -25,7 +25,14 @@ npm uninstall raw-socket
 npm uninstall @justjam2013/raw-socket
 ```
 
-Now update to Node.js 24. After updating Node.js (and NPM if needed), run the following commands before restarting Homebridge:
+Now update to Node.js 24 (and NPM if needed). Verify the versions:
+
+```
+node --version    <--- should be v24.11.0 or higher
+npm --version     <--- should be 11.6.1 or higher
+```
+
+After updating Node.js (and NPM if needed), run the following commands before restarting Homebridge:
 
 ```
 npm uninstall @justjam2013/raw-socket
@@ -34,7 +41,7 @@ npm install @justjam2013/raw-socket
 
 ### Updating Docker
 
-If you are installing Virtual Accessories For Homebridge in the Homebridge Docker image, you will need to ensure that the platform-native library `@justjam2013/raw-socket` is also updated. The first step is a one-time to clear out old libraries:
+If you are installing Virtual Accessories For Homebridge in the Homebridge Docker image, the new image will have the correct versions of Node.js and NPM. However you will need to ensure that the platform-native library `@justjam2013/raw-socket` is also updated. The first step is a one-time to clear out old libraries:
 
 ```
 npm uninstall raw-socket
