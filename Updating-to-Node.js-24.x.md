@@ -14,7 +14,7 @@
 
 ### Updating to Node.js 24.x
 
-Virtual Accessories For Homebridge has dependencies on platform-native libraries, which get compiled for that particular platform at install time. The original library `raw-socket` appears to have being abandoned and not compatible with Node.js 24.x. To ensure that the plugin still runs with the latest versions of Node.js, it was migrated from `raw-socket` to the platform-native library `@justjam2013/raw-socket`, which is backward compatible with Node.js 18.x, 20.x, and 22.x. However you will need to make some small changes to ensure that the new library is compiled for version of Node.js that you are using.
+Virtual Accessories For Homebridge has dependencies on platform-native libraries, which get compiled for that particular platform at install time. The original `raw-socket` library appears to have being abandoned and not compatible with Node.js 24.x. To ensure that the plugin still runs with the latest versions of Node.js, it was migrated from `raw-socket` to the platform-native library `@justjam2013/raw-socket`, which is backward compatible with Node.js 18.x, 20.x, and 22.x. However you will need to make some small changes to ensure that the new library is compiled for version of Node.js that you are using.
 
 ### Updating manually
 
@@ -25,11 +25,26 @@ npm uninstall @justjam2013/raw-socket
 npm install @justjam2013/raw-socket
 ```
 
-### Updating Docker
-
-If you are installing Virtual Accessories For Homebridge in the Homebridge Docker image, you will need to also add or update the following lines in your `config/startup.sh`:
+Additionally, you will need to remove the original `raw-socket`. Run this once:
 
 ```
+npm uninstall raw-socket
+```
+
+### Updating Docker
+
+If you are installing Virtual Accessories For Homebridge in the Homebridge Docker image, you will need to also replace the following lines in your `config/startup.sh`:
+
+```
+npm uninstall raw-socket
+npm install raw-socket
+```
+
+with the following (you want to make sure the original `raw-socket` library is no longer installed):
+
+```
+npm uninstall raw-socket
+
 npm uninstall @justjam2013/raw-socket
 npm install @justjam2013/raw-socket
 ```
