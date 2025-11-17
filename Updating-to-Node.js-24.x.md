@@ -35,8 +35,7 @@ npm --version     <--- should be 11.6.1 or higher
 After updating Node.js (and NPM if needed), run the following commands before restarting Homebridge:
 
 ```
-npm uninstall @justjam2013/raw-socket
-npm install @justjam2013/raw-socket
+npm rebuild @justjam2013/raw-socket --update-binary
 ```
 
 ### Updating Docker
@@ -58,6 +57,5 @@ npm install raw-socket
 with the following:
 
 ```
-npm uninstall @justjam2013/raw-socket
-npm install @justjam2013/raw-socket
+npm rebuild @justjam2013/raw-socket --update-binary
 ```
