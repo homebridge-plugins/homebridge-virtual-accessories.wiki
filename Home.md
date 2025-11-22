@@ -26,4 +26,6 @@ Here you will find additional documentation, like guides to update your configur
 
 📝 [Updating to Node.js 24.x](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Updating-to-Node.js-24.x)
 
+📝 [Webhook server requests using query parameters](https://github.com/justjam2013/homebridge-virtual-accessories/wiki/Webhook-server-requests-using-query-parameters)
+
 ## <!-- Thin separator line -->
