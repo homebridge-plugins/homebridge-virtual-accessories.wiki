@@ -25,18 +25,23 @@ npm uninstall raw-socket
 npm uninstall @justjam2013/raw-socket
 ```
 
-Now update to Node.js 24 (and NPM if needed). Before restarting HomeBridge, verify that you have the correct versions installed ...
+Now update to Node.js 24 (and NPM if needed). Before restarting HomeBridge ...
+
+First verify that you have the correct versions installed:
 
 ```
 node --version    <--- should be v24.11.0 or higher
 npm --version     <--- should be 11.6.1 or higher
 ```
+If `node --version` does not display v24.x, then there is an issue with how Node is installed on your system and you will need to figure out why there is a discrepancy.
 
-... then rebuild the native library:
+Then rebuild the native library:
 
 ```
 npm rebuild @justjam2013/raw-socket --update-binary
 ```
+
+Now you can restart HomeBridge, with the native library built against Node v24.x.
 
 ### Updating Docker
 
