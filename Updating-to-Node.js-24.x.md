@@ -33,7 +33,7 @@ First verify that you have the correct versions installed:
 node --version    <--- should be v24.11.0 or higher
 npm --version     <--- should be 11.6.1 or higher
 ```
-If `node --version` does not display v24.x, then there is an issue with how Node is installed on your system and you will need to figure out why there is a discrepancy. As there are multiple ways that Node could have been installed (direct download from `nodejs.org`, using `Homebrew`, or using `nvm`), make sure that you have only one version installed.
+If `node --version` does not display v24.x, then there is an issue with how Node is installed on your system and you will need to figure out why there is a discrepancy. There are multiple ways that Node could have been installed (direct download from `nodejs.org`, using `Homebrew`, or using `nvm`), so you will need to make sure that you have only one version installed.
 
 Then rebuild the native library:
 
