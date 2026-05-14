@@ -25,7 +25,7 @@ npm uninstall raw-socket
 npm uninstall @justjam2013/raw-socket
 ```
 
-Now update to Node.js 24 (and NPM if needed). Before restarting HomeBridge ...
+Now update to Node.js 24 (and NPM if needed). **Before restarting HomeBridge ...**
 
 First verify that you have the correct versions installed:
 
