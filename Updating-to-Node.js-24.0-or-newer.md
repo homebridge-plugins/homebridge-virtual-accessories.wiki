@@ -5,7 +5,7 @@
 
   </summary>
 
-  - [Updating to Node.js 24.x](#updating-to-nodejs-24x)
+  - [Updating to Node.js 24.x](#updating-to-nodejs-240-or-newer)
   - [Updating manually](#updating-manually)
   - [Updating Docker](#updating-docker)
 </details>
