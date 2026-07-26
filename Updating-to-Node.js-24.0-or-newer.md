@@ -14,7 +14,7 @@
 
 ### Updating to Node.js 24.0 or newer
 
-Virtual Accessories For Homebridge has dependencies on platform-native libraries, which get compiled for that particular platform at install time. The original `raw-socket` library appears to have being abandoned and not compatible with Node.js 24.0 or newer. To ensure that the plugin still runs with the latest versions of Node.js, it was migrated from `raw-socket` to the platform-native library `@justjam2013/raw-socket`, which is backward compatible with Node.js 18.x, 20.x, and 22.x. However you will need to make some small changes to ensure that the new library is compiled for version of Node.js that you are using.
+Virtual Accessories For Homebridge has dependencies on platform-native libraries, which get compiled for that particular platform at install time. The original `raw-socket` library appears to have being abandoned and not compatible with Node.js 24.0 or newer. To ensure that the plugin still runs with the latest versions of Node.js, it was migrated from `raw-socket` to the platform-native library `@justjam2013/raw-socket`, which is backward compatible with Node.js 18.x, 20.x, and 22.x. However you will need to make some small changes to ensure that the new library is compiled for the version of Node.js that you are using.
 
 ### Updating manually
 
@@ -52,14 +52,14 @@ npm uninstall raw-socket
 npm uninstall @justjam2013/raw-socket
 ```
 
-Then you will need to replace the following lines in your `config/startup.sh`:
+Then you will need to remove the following lines in your `config/startup.sh`, if present:
 
 ```
 npm uninstall raw-socket
 npm install raw-socket
 ```
 
-with the following:
+Finally add the following to your `config/startup.sh`:
 
 ```
 npm rebuild @justjam2013/raw-socket --update-binary
